@@ -27,7 +27,7 @@ public class ProductionLineData : MonoBehaviour
             yield break;
 
         using var request = UnityWebRequest.Get(url);
-        request.timeout = 10;
+        //request.timeout = 10;
 
         yield return request.SendWebRequest();
 
